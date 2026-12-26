@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-header">
+            <h1>University Registration Form</h1>
+            <p>Please fill out the form below to register.</p>
+        </div>
+
+        <form>
+            <div class="section">
+                <h2>Personal Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" name="firstName" id="firstName" placeholder="e.g: Tony" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" name="lastName" id="lastName" placeholder="e.g: Stark" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" name="dob" id="dob">
+                    </div>
+
+                    <div class="form-group">
+                        <h3>Gender</h3>
+                        <div class="options-group">
+                            <label class="option-pill" for="male">
+                                <input type="radio" name="gender" id="male" value="male"> Male
+                            </label>
+                            <label class="option-pill" for="female">
+                                <input type="radio" name="gender" id="female" value="female"> Female
+                            </label>
+                            <label class="option-pill" for="other">
+                                <input type="radio" name="gender" id="other" value="other"> Other
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h3>Upload Your Photo</h3>
+                    <input type="file" name="file" accept="image/*">
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Contact Information</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="e.g: tonystark3000@gmail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" name="phone" id="phone" placeholder="e.g: 9876543210">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="Maddress">Mailing Address</label>
+                    <input type="text" name="Address" id="Maddress" placeholder="Street Address, City, State, ZIP Code">
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Academic Information</h2>
+
+                <div class="form-group">
+                    <label for="course">Select Your Course</label>
+                    <select name="course" id="course">
+                        <option value="CSE">CSE</option>
+                        <option value="Electrical">Electrical</option>
+                        <option value="Mechanical">Mechanical</option>
+                        <option value="Civil">Civil</option>
+                        <option value="CS-IT">CS-IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <h3>Extracurricular Activities</h3>
+                    <div class="options-group">
+                        <label class="option-pill" for="sports">
+                            <input type="checkbox" name="interest" id="sports" value="sports"> Sports
+                        </label>
+                        <label class="option-pill" for="music">
+                            <input type="checkbox" name="interest" id="music" value="Music & Arts"> Music &amp; Arts
+                        </label>
+                        <label class="option-pill" for="tech">
+                            <input type="checkbox" name="interest" id="tech" value="Technology Clubs"> Technology Clubs
+                        </label>
+                        <label class="option-pill" for="volunteering">
+                            <input type="checkbox" name="interest" id="volunteering" value="Volunteering"> Volunteering
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Create Your Account</h2>
+
+                <div class="form-group">
+                    <label for="password">Create a Password</label>
+                    <input type="password" name="password" id="password" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="questions">Security Question</label>
+                        <select name="questions" id="questions">
+                            <option value="pet">What was your first pet's name?</option>
+                            <option value="bike">What was your first bike brand name?</option>
+                            <option value="mobile">What was your second mobile brand name?</option>
+                            <option value="movie">Which movie did you watch at the theater for the first time?</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="securityAnswer">Security Answer</label>
+                        <input type="text" id="securityAnswer" name="SecurityAnswer">
+                    </div>
+                </div>
+
+                <div class="terms-group">
+                    <input type="checkbox" id="tc" name="TC" value="Agree" required>
+                    <label for="tc">I agree to the Terms and Conditions</label>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="submit">Register</button>
+                <button type="reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
