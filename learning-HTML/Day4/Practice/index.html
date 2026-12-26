@@ -3,58 +3,303 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Apple ID Style Registration</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: 
+                radial-gradient(at 15% 15%, #a5f3fc 0px, transparent 50%),
+                radial-gradient(at 85% 20%, #ddd6fe 0px, transparent 50%),
+                radial-gradient(at 80% 85%, #fbcfe8 0px, transparent 50%),
+                radial-gradient(at 20% 80%, #bae6fd 0px, transparent 50%),
+                #f2f2f7;
+            color: #1d1d1f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        form {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            padding: 36px 32px;
+            border-radius: 28px;
+            width: 100%;
+            max-width: 450px;
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 
+                0 24px 48px rgba(0, 0, 0, 0.08),
+                0 8px 16px rgba(0, 0, 0, 0.04),
+                inset 0 1px 1px rgba(255, 255, 255, 1);
+            transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+        }
+
+        form:hover {
+            transform: translateY(-3px);
+            box-shadow: 
+                0 30px 60px rgba(0, 0, 0, 0.11),
+                0 10px 20px rgba(0, 0, 0, 0.05),
+                inset 0 1px 1px rgba(255, 255, 255, 1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 26px;
+        }
+
+        h2 {
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #1d1d1f;
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #6e6e73;
+            font-weight: 400;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group > label,
+        .group-title {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: 600;
+            font-size: 13px;
+            color: #3a3a3c;
+            letter-spacing: -0.1px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="password"] {
+            width: 100%;
+            padding: 13px 16px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 14px;
+            font-size: 16px;
+            color: #1d1d1f;
+            box-shadow: 
+                0 2px 5px rgba(0, 0, 0, 0.03),
+                inset 0 1px 2px rgba(0, 0, 0, 0.04);
+            transition: all 0.2s ease;
+        }
+
+        input::placeholder {
+            color: #8e8e93;
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        input[type="password"]:focus {
+            outline: none;
+            background-color: #ffffff;
+            border-color: #007aff;
+            box-shadow: 
+                0 0 0 4px rgba(0, 122, 255, 0.2),
+                0 4px 12px rgba(0, 122, 255, 0.08);
+        }
+
+        .segmented-control {
+            display: flex;
+            background-color: rgba(118, 118, 128, 0.12);
+            padding: 3px;
+            border-radius: 12px;
+            gap: 3px;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+        }
+
+        .segmented-item {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            cursor: pointer;
+            padding: 8px 10px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1d1d1f;
+            transition: all 0.2s ease;
+            user-select: none;
+        }
+
+        .segmented-item input[type="radio"] {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .segmented-item:has(input:checked) {
+            background-color: #ffffff;
+            font-weight: 600;
+            box-shadow: 
+                0 3px 8px rgba(0, 0, 0, 0.12),
+                0 1px 1px rgba(0, 0, 0, 0.04);
+        }
+
+        .options-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: 6px;
+        }
+
+        .pill-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1d1d1f;
+            padding: 8px 14px;
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+            user-select: none;
+        }
+
+        .pill-item:hover {
+            background-color: #ffffff;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .pill-item:active {
+            transform: scale(0.96);
+        }
+
+        .pill-item:has(input:checked) {
+            background-color: #007aff;
+            color: #ffffff;
+            border-color: #007aff;
+            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.35);
+        }
+
+        .pill-item input[type="checkbox"] {
+            accent-color: #ffffff;
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+        }
+
+        /* 3D Apple Blue CTA Button */
+        input[type="submit"] {
+            width: 100%;
+            padding: 14px;
+            margin-top: 14px;
+            background: linear-gradient(180deg, #1a8cff 0%, #007aff 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: -0.2px;
+            cursor: pointer;
+            box-shadow: 
+                0 6px 16px rgba(0, 122, 255, 0.35),
+                0 2px 0 #005bb5,
+                inset 0 1px 1px rgba(255, 255, 255, 0.4);
+            transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.2s;
+        }
+
+        input[type="submit"]:hover {
+            filter: brightness(1.04);
+            transform: translateY(-1px);
+            box-shadow: 
+                0 8px 20px rgba(0, 122, 255, 0.42),
+                0 3px 0 #005bb5,
+                inset 0 1px 1px rgba(255, 255, 255, 0.5);
+        }
+
+        input[type="submit"]:active {
+            transform: translateY(2px) scale(0.99);
+            box-shadow: 
+                0 2px 8px rgba(0, 122, 255, 0.3),
+                0 0px 0 #005bb5;
+        }
+    </style>
 </head>
 <body>
     
     <form>
+        <div class="header">
+            <h2>Create Account</h2>
+            <p class="subtitle">Enter your details to get started</p>
+        </div>
 
-        <label for="name">Name:</label>
-        <input type="text" name="userName" id="name">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" name="userName" id="name" placeholder="Jane Appleseed" required>
+        </div>
 
-        <br><br>
+        <div class="form-group">
+            <label for="fatherName">Father's Name</label>
+            <input type="text" name="fatherName" id="fatherName" placeholder="John Appleseed" required>
+        </div>
 
-        <label for="fatherName">Father Name</label>
-        <input type="text" name="fatherName" id="fatherName">
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" name="userAge" id="age" min="1" max="120" placeholder="24" required>
+        </div>
 
-        <br><br>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Required" required>
+        </div>
 
-        <label for="age">Age:</label>
-        <input type="number" name="userAge" id="age">
+        <div class="form-group">
+            <span class="group-title">Gender</span>
+            <div class="segmented-control">
+                <label class="segmented-item" for="male">
+                    <input type="radio" name="gender" id="male" value="male" checked> Male
+                </label>
+                <label class="segmented-item" for="female">
+                    <input type="radio" name="gender" id="female" value="female"> Female
+                </label>
+                <label class="segmented-item" for="other">
+                    <input type="radio" name="gender" id="other" value="other"> Other
+                </label>
+            </div>
+        </div>
 
-        <br><br>
+        <div class="form-group">
+            <span class="group-title">Subjects</span>
+            <div class="options-group">
+                <label class="pill-item" for="cpp">
+                    <input type="checkbox" name="subject" id="cpp" value="c++"> C++
+                </label>
+                <label class="pill-item" for="java">
+                    <input type="checkbox" name="subject" id="java" value="java"> Java
+                </label>
+                <label class="pill-item" for="python">
+                    <input type="checkbox" name="subject" id="python" value="python"> Python
+                </label>
+                <label class="pill-item" for="javascript">
+                    <input type="checkbox" name="subject" id="javascript" value="javascript"> JavaScript
+                </label>
+            </div>
+        </div>
 
-        <label for="password">Password:</label>
-        <input type="password" name="password" id="password">
-
-        <br><br>
-
-        <label for="male">Male</label>
-        <input type="radio" name="gender" id="male" value="male">
-
-        <label for="femail">Female</label>
-        <input type="radio" name="gender" id="femail" value="femail">
-
-        <label for="other">Other</label>
-        <input type="radio" name="gender" id="other" value="other">
-
-        <br><br>
-
-        <label for="c++">C++</label>
-        <input type="checkbox" name="subject" id="c++" value="c++">
-
-        <label for="java">Java</label>
-        <input type="checkbox" name="subject" id="java" value="java">
-
-        <label for="python">Python</label>
-        <input type="checkbox" name="subject" id="python" value="python">
-
-        <label for="javascript">Java Script</label>
-        <input type="checkbox" name="subject", id="javascript" value="javascript">
-
-        <br><br>
-        <input type="submit">
-
+        <input type="submit" value="Continue">
     </form>
 
 </body>
