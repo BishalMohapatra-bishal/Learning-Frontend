@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Web Developer</title>
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fb;
+            color: #2b2d42;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header & Navigation (Matches All Pages) */
+        header {
+            background-color: #1e62d0;
+            color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        header a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        header a:hover,
+        header a[href="about.html"] {
+            background-color: #e63946;
+        }
+
+        /* Main Content Card */
+        main {
+            flex: 1;
+            max-width: 850px;
+            width: 92%;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        main p {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1e62d0;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e2e8f0;
+            width: 100%;
+        }
+
+        /* Responsive Video Player */
+        video {
+            width: 100%;
+            max-width: 720px;
+            height: auto;
+            max-height: 450px;
+            border-radius: 10px;
+            background-color: #0f172a;
+            border: 3px solid #e2e8f0;
+            box-shadow: 0 8px 20px rgba(30, 98, 208, 0.12);
+        }
+
+        /* Footer (Matches All Pages) */
+        footer {
+            background-color: #2b2d42;
+            color: #ffffff;
+            text-align: center;
+            padding: 16px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>This is our About Page</h1>
+        <ul>
+            <li><a href="index&css.html">HomePage</a></li>
+            <li><a href="contact&css.html">Contact Us</a></li>
+            <li><a href="course&css.html">Courses</a></li>
+            <li><a href="about&css.html">About Us</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <p>I am telling about the tutor, his introduction is bellow</p>
+        <video autoplay controls height="400">
+            <source src="./mycloud.mp4" type="video/mp4">
+        </video>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; All rights are reserved</p>
+    </footer>
+
+</body>
+</html>
