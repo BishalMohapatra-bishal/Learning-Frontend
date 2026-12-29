@@ -1,0 +1,32 @@
+h1{
+    background-color:darkorange;
+    height: 300px;
+    width: 300px;
+
+    /* border-width: 5px;
+    border-style: solid;
+    border-color: darkred; */
+
+    border: 10px solid greenyellow;
+    padding: 10px;
+    margin: 10px;
+
+    /* border-top: 10px solid black;
+    border-left: 10px solid black;
+    border-right: 10px solid black;
+    border-bottom: 10px solid black; 
+    
+    SAME ON PADDING AS WELL
+    SAME ON MARGIN AS WELL
+    */
+
+    margin: 10px 20px 30px 40px;
+    padding: 10px 20px 30px 40px;
+}
+
+h2{
+    background-color: palevioletred;
+    border: 2px solid purple;
+
+    border-radius: 10px;
+}
