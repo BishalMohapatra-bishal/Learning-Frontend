@@ -1,0 +1,23 @@
+/* class based selection */
+/* .third{
+    background-color: springgreen;
+} */
+
+/* groupe based selection */
+
+h1, #second{
+    background-color: aqua;
+}
+
+h1{
+    font-size: 50px;
+}
+
+li{
+    font-size: 1em;
+}
+
+h2{
+    font-size: 2rem;
+    font-family:'Courier New', Courier, monospace;
+}

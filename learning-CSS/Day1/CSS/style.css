@@ -1,0 +1,23 @@
+/* Tag Element selector */
+
+/* h1{
+    background-color: yellowgreen;
+}
+
+h2{
+    background-color: yellow;
+} */
+
+/*Id base selection # based selection*/
+/* #first{
+    background-color: yellowgreen;
+}
+
+#second{
+    background-color:cadetblue;
+} */
+
+/* class based selection */
+.third{
+    background-color: springgreen;
+}
